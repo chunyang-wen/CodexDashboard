@@ -3,6 +3,14 @@
     <channel>
         <title>CodexDashboard</title>
         <item>
+            <title>0.2.8</title>
+            <pubDate>Sun, 20 Dec 2026 07:29:02 +0800</pubDate>
+            <sparkle:version>20261220072155</sparkle:version>
+            <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/chunyang-wen/CodexDashboard/releases/download/v0.2.8/CodexDashboard-0.2.8.zip" length="12619805" type="application/octet-stream" sparkle:edSignature="QXDLbFyVZL7zb+HRzVMeQ5dRY0+WVLN5Id7cTozROF+DZPGNngqizLtuqobb91Wd+wkNrq0m/3Opi3zMcHhfBA=="/>
+        </item>
+        <item>
             <title>0.2.7</title>
             <description sparkle:format="html"><![CDATA[
                 <h3>What's new in v0.2.7</h3>
@@ -34,22 +42,6 @@
             <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/chunyang-wen/CodexDashboard/releases/download/v0.2.6/CodexDashboard-0.2.6.zip" length="12414330" type="application/octet-stream" sparkle:edSignature="pVrxFYl6y9F+4KPqChNDiKd9XjtuI2BpMbCMNoVJOdunwK7k+6A+QmZ85Sgm84q22LaIFYWUgk66eYj/rJrPCA=="/>
-        </item>
-        <item>
-            <title>0.2.5</title>
-            <description sparkle:format="html"><![CDATA[
-                <h3>What's new in v0.2.5</h3>
-                <ul>
-                    <li>Added service-tier-aware cost estimates, applying the Fast/Priority multiplier when the rollout reports it.</li>
-                    <li>Added bundled pricing for gpt-6-astra effective September 3, 2026, with improved historical pricing fallback.</li>
-                    <li>Preserved service-tier data through usage history and indexes, and displayed it in session details so mixed-tier sessions are priced correctly.</li>
-                </ul>
-            ]]></description>
-            <pubDate>Fri, 04 Sep 2026 18:54:19 +0800</pubDate>
-            <sparkle:version>20260904185146</sparkle:version>
-            <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/chunyang-wen/CodexDashboard/releases/download/v0.2.5/CodexDashboard-0.2.5.zip" length="12315163" type="application/octet-stream" sparkle:edSignature="gewc8FCESU0hzTLknlXj6MnXFIc6x8KjTMtl5RkTIVIL7a3+5i5X/QycVvecGpWAkMfCDQnP1U8+ZUitb4DMAg=="/>
         </item>
     </channel>
 </rss>
