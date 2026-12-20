@@ -4,6 +4,12 @@
         <title>CodexDashboard</title>
         <item>
             <title>0.2.9</title>
+            <description sparkle:format="html"><![CDATA[
+                <h3>What's new in v0.2.9</h3>
+                <ul>
+                    <li>Displayed exact local date and time inline in parentheses next to relative countdowns for quota resets and banked reset expiries in the menu bar popover.</li>
+                </ul>
+            ]]></description>
             <pubDate>Sun, 20 Dec 2026 09:29:56 +0800</pubDate>
             <sparkle:version>20261220092829</sparkle:version>
             <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
