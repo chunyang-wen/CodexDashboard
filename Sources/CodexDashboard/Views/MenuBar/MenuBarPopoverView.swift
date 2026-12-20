@@ -168,18 +168,15 @@ struct MenuBarDashboardView: View {
                 .foregroundStyle(.secondary)
 
                 ForEach(credits) { credit in
-                    HStack(alignment: .firstTextBaseline, spacing: 12) {
+                    HStack(spacing: 12) {
                         Text("1")
                             .monospacedDigit()
                             .frame(width: countColumnWidth, alignment: .leading)
                         if let expiresAt = credit.expiresAt {
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text(expiresAt, style: .relative)
-                                Text(expiresAt.formatted(date: .abbreviated, time: .shortened))
-                                    .font(.caption.monospacedDigit())
-                                    .foregroundStyle(.secondary)
-                            }
-                            .frame(maxWidth: .infinity, alignment: .leading)
+                            Text("\(Text(expiresAt, style: .relative)) \(Text("(\(formattedDateTime(expiresAt)))").foregroundStyle(.secondary))")
+                                .monospacedDigit()
+                                .lineLimit(1)
+                                .frame(maxWidth: .infinity, alignment: .leading)
                         } else {
                             Text("—")
                                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -199,7 +196,11 @@ struct MenuBarDashboardView: View {
             }
         }
         .padding(14)
-        .frame(width: 260, alignment: .leading)
+        .frame(width: 300, alignment: .leading)
+    }
+
+    private func formattedDateTime(_ date: Date) -> String {
+        date.formatted(.dateTime.month(.abbreviated).day().hour().minute())
     }
 
     private func quotaSection(_ windows: [UsageQuotaWindow]) -> some View {
@@ -279,14 +280,11 @@ struct MenuBarDashboardView: View {
                 alertRemainingPercent: marker.remainingPercent,
                 showsAlertMarker: markerEnabled
             )
-            HStack(alignment: .firstTextBaseline) {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("Resets \(window.resetsAt, style: .relative)")
-                    Text(window.resetsAt.formatted(date: .abbreviated, time: .shortened))
-                        .font(.caption2.monospacedDigit())
-                        .foregroundStyle(.tertiary)
-                }
-                Spacer()
+            HStack {
+                Text("Resets \(Text(window.resetsAt, style: .relative)) (\(formattedDateTime(window.resetsAt)))")
+                    .monospacedDigit()
+                    .lineLimit(1)
+                Spacer(minLength: 8)
                 if markerEnabled {
                     HStack(spacing: 4) {
                         Circle()
